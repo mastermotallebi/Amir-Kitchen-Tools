@@ -1,0 +1,14 @@
+<svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" rx="20" fill="#F5F4F1"/>
+  <ellipse cx="160" cy="188" rx="102" ry="13" fill="#E4E0D7"/>
+  <!-- Salt & Pepper Grinders -->
+  <rect x="78" y="82" width="38" height="98" rx="10" fill="#2B2D31"/>
+  <rect x="82" y="64" width="30" height="20" rx="8" fill="#C9945A"/>
+  <rect x="128" y="82" width="38" height="98" rx="10" fill="#EAE6DD" stroke="#CBC4B8" stroke-width="2"/>
+  <rect x="132" y="64" width="30" height="20" rx="8" fill="#C9945A"/>
+  <!-- Olive Oil Glass Dispenser -->
+  <path d="M192 94 L202 74 H224 L234 94 V172 C234 178, 229 182, 222 182 H204 C197 182, 192 178, 192 172 Z" fill="#FFFFFF" fill-opacity="0.82" stroke="#B8C0C7" stroke-width="2"/>
+  <rect x="197" y="122" width="32" height="54" rx="4" fill="#88C136" fill-opacity="0.45"/>
+  <path d="M208 74 V58 H218 V74" stroke="#5A5A5A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M218 58 L234 50" stroke="#5A5A5A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

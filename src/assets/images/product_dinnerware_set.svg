@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" rx="20" fill="#F5F4F1"/>
+  <ellipse cx="160" cy="182" rx="108" ry="16" fill="#E5E1D8"/>
+  <!-- Large Dinner Plate -->
+  <ellipse cx="138" cy="138" rx="68" ry="44" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="2.5"/>
+  <ellipse cx="138" cy="138" rx="46" ry="28" fill="#FAF9F6" stroke="#E7E2D8" stroke-width="1.5"/>
+  <!-- Rim accent -->
+  <ellipse cx="138" cy="138" rx="63" ry="40" stroke="#EFA920" stroke-width="1.2" stroke-opacity="0.65"/>
+  <!-- Salad Bowl on top -->
+  <path d="M98 112 C98 142, 178 142, 178 112 Z" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="2.2"/>
+  <ellipse cx="138" cy="112" rx="40" ry="12" fill="#F6F4EF" stroke="#D6D1C7" stroke-width="2"/>
+  <!-- Side Cup & Saucer -->
+  <ellipse cx="232" cy="154" rx="34" ry="14" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="2"/>
+  <path d="M212 122 H252 V142 C252 153, 212 153, 212 142 Z" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="2"/>
+  <path d="M252 127 C264 127, 264 143, 252 143" stroke="#D6D1C7" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="232" cy="122" rx="20" ry="6" fill="#EFECE6" stroke="#D6D1C7" stroke-width="1.5"/>
+</svg>

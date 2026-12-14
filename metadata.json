@@ -1,0 +1,8 @@
+{
+  "name": "فروشگاه لوازم آشپزخانه امیر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی فروشگاه لوازم آشپزخانه امیر—فروش انواع لوازم آشپزخانه، ظروف",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

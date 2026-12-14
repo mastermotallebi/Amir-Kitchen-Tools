@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" rx="20" fill="#F5F4F1"/>
+  <ellipse cx="160" cy="176" rx="102" ry="16" fill="#E3DFD6"/>
+  <!-- Left & Right Cast Iron Handles -->
+  <path d="M56 128 C40 128, 40 144, 56 144" stroke="#2B2D31" stroke-width="8" stroke-linecap="round"/>
+  <path d="M264 128 C280 128, 280 144, 264 144" stroke="#2B2D31" stroke-width="8" stroke-linecap="round"/>
+  <!-- Pan Body -->
+  <path d="M62 122 L76 160 C82 172, 238 172, 244 160 L258 122 Z" fill="#2B2D31"/>
+  <!-- Pan Top Rim -->
+  <ellipse cx="160" cy="122" rx="98" ry="28" fill="#3D4046" stroke="#1E2022" stroke-width="2.5"/>
+  <ellipse cx="160" cy="122" rx="88" ry="23" fill="#232529"/>
+  <!-- Grill Ribs -->
+  <path d="M92 124 L228 124 M100 116 L220 116 M100 132 L220 132 M116 108 L204 108 M116 138 L204 138" stroke="#373A40" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Subtle Coral Silicone Handle Sleeves -->
+  <rect x="42" y="124" width="14" height="24" rx="6" fill="#D9443F"/>
+  <rect x="264" y="124" width="14" height="24" rx="6" fill="#D9443F"/>
+</svg>
